@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#########",
+    "####R##M#",
+    "##LEAGUE#",
+    "####N##T#",
+    "#P##G#SAN",
+    "#A#TEST##",
+    "#R##R#O##",
+    "GIBBS#C##",
+    "#S####K##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "RANGERS",
+      "clue": "News headline: Scottish Premiership: _____ ease to victory after Dundee keeper’s bizarre…",
+      "topic": "sports",
+      "source": {
+        "title": "Scottish Premiership: Rangers ease to victory after Dundee keeper’s bizarre red card",
+        "url": "https://www.theguardian.com/football/2026/dec/30/scottish-premiership-rangers-dundee-camilo-duran-celtic-aberdeen-motherwell-hibernian-st-mirren",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "META",
+      "clue": "News headline: _____ AI chief apologizes for saying AI is superior to ‘stupid…",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "LEAGUE",
+      "clue": "From today’s report: …now has more Premier _____ goals (three) than starts…",
+      "topic": "sports",
+      "source": {
+        "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "PARIS",
+      "clue": "From today’s report: …Later she moved to _____, eventually hosting the French…",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+        "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 7,
+      "answer": "SAN",
+      "clue": "News headline: …AI and the hellish job hunt in today’s _____ Francisco",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Gigs, AI and the hellish job hunt in today’s San Francisco",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "STOCK",
+      "clue": "From today’s report: …on which the US _____ market heavily depends. Some…",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "TEST",
+      "clue": "News headline: …swap went wrong and Bedingham seized his chance: _____ match takeaways",
+      "topic": "sports",
+      "source": {
+        "title": "Cox-Smith job swap went wrong and Bedingham seized his chance: Test match takeaways",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/cox-smith-bedingham-test-match-takeaways-south-africa-england-cricket",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "GIBBS",
+      "clue": "News headline: _____-White inspires Forest fightback…",
+      "topic": "sports",
+      "source": {
+        "title": "Gibbs-White inspires Forest fightback before Burn’s reckless red for Newcastle Gibbs-White inspires Forest fightback before Burn’s reckless red for Newcastle",
+        "url": "https://www.theguardian.com/football/2026/dec/30/newcastle-united-nottingham-forest-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "RANGERS"
+        },
+        {
+          "word": "2D",
+          "guess": "META"
+        },
+        {
+          "word": "5A",
+          "guess": "SAN"
+        },
+        {
+          "word": "6A",
+          "guess": "TEST"
+        },
+        {
+          "word": "3A",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "7A",
+          "guess": "GIBBS"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "RANGERS"
+        },
+        {
+          "word": "2D",
+          "guess": "META"
+        },
+        {
+          "word": "5A",
+          "guess": "SAN"
+        },
+        {
+          "word": "6A",
+          "guess": "TEST"
+        },
+        {
+          "word": "4D",
+          "guess": "PARIS"
+        },
+        {
+          "word": "7A",
+          "guess": "GIBBS"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "RANGERS"
+        },
+        {
+          "word": "2D",
+          "guess": "META"
+        },
+        {
+          "word": "5A",
+          "guess": "SAN"
+        },
+        {
+          "word": "6A",
+          "guess": "TEST"
+        },
+        {
+          "word": "5D",
+          "guess": "STOCK"
+        },
+        {
+          "word": "7A",
+          "guess": "GIBBS"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

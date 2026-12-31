@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "train-1",
+  "news_date": "2026-12-24",
+  "grid": [
+    "######C#S",
+    "#####ROOT",
+    "##B#S#U#A",
+    "##O#T#N#R",
+    "#TOBACCO#",
+    "##K#D#I##",
+    "###VILLA#",
+    "####U####",
+    "##COMPANY"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "COUNCIL",
+      "clue": "From today’s report: …s commissioner, the Arts _____ of Wales, the future…",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
+        "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "STAR",
+      "clue": "From today’s report: …Rukh Khan’s all-_____ Christmas action extravaganza runs…",
+      "topic": "entertainment",
+      "source": {
+        "title": "King review – Shah Rukh Khan as funny-charming as ever in glorious festive-season dadsploitation",
+        "url": "https://www.theguardian.com/film/2026/dec/24/king-review-shah-rukh-khan-glorious-dadsploitation-suhana-khan",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "answer": "ROOT",
+      "clue": "From today’s report: …of 312, and with Joe _____ going well at the…",
+      "topic": "sports",
+      "source": {
+        "title": "Tribe’s fearless debut reminded me of Alastair Cook. He must keep his England place if fit",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-england-south-africa-cricket-second-test-alastair-cook",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "BOOK",
+      "clue": "From today’s report: …that’s a film, _____, album or show, suspecting…",
+      "topic": "entertainment",
+      "source": {
+        "title": "What do Guardian critics really watch at Christmas? | The Close Up",
+        "url": "https://www.theguardian.com/culture/audio/2026/dec/24/what-do-guardian-critics-really-watch-at-christmas-the-close-up",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "STADIUM",
+      "clue": "News headline: Brighton plot landmark women’s _____ with hope that ‘others follow…",
+      "topic": "sports",
+      "source": {
+        "title": "Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
+        "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "TOBACCO",
+      "clue": "News headline: _____ group Imperial Brands ‘minded to recommend’ fifth takeover offer from…",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
+        "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "VILLA",
+      "clue": "From today’s report: …Johan Manzambi have helped _____ fans forget the departures…",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League: 10 things to look out for this weekend",
+        "url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "COMPANY",
+      "clue": "From today’s report: …as the Norwich Soap _____ and South East Coffee…",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Collective independence’: how one UK department store has bucked the trend to thrive",
+        "url": "https://www.theguardian.com/business/2026/dec/24/jarrolds-norwich-department-store-thriving",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "STADIUM"
+        },
+        {
+          "word": "6A",
+          "guess": "TOBACCO"
+        },
+        {
+          "word": "3A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "7A",
+          "guess": "VILLA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "STADIUM"
+        },
+        {
+          "word": "6A",
+          "guess": "TOBACCO"
+        },
+        {
+          "word": "2D",
+          "guess": "STAR"
+        },
+        {
+          "word": "4D",
+          "guess": "BOOK"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "STADIUM"
+        },
+        {
+          "word": "6A",
+          "guess": "TOBACCO"
+        },
+        {
+          "word": "1D",
+          "guess": "COUNCIL"
+        },
+        {
+          "word": "8A",
+          "guess": "COMPANY"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

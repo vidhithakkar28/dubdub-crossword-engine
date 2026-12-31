@@ -1,0 +1,237 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-24",
+    "article_count": 36,
+    "clue_mix": {
+      "headline": 2,
+      "current_affairs": 2,
+      "entertainment": 2,
+      "sports": 2
+    },
+    "styles": {
+      "6A": "headline",
+      "5D": "headline",
+      "1D": "body",
+      "4D": "body",
+      "8A": "body",
+      "7A": "body",
+      "3A": "body",
+      "2D": "body"
+    },
+    "scores": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 4
+    },
+    "mean": 4.0,
+    "objective": 1.5,
+    "policy_before": {
+      "round": 0,
+      "headline_target": 2,
+      "topic_weight": {
+        "sports": 1.0,
+        "entertainment": 1.0,
+        "current_affairs": 1.0
+      }
+    },
+    "policy_after": {
+      "round": 1,
+      "headline_target": 4,
+      "topic_weight": {
+        "sports": 1.35,
+        "entertainment": 1.35,
+        "current_affairs": 1.35
+      }
+    },
+    "change": "Headline clue quota 2 → 4; topic weights {'sports': 1.0, 'entertainment': 1.0, 'current_affairs': 1.0} → {'sports': 1.35, 'entertainment': 1.35, 'current_affairs': 1.35}. Based only on observed persona scores."
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-25",
+    "article_count": 29,
+    "clue_mix": {
+      "headline": 4,
+      "sports": 2,
+      "current_affairs": 1,
+      "entertainment": 1
+    },
+    "styles": {
+      "5A": "headline",
+      "4D": "body",
+      "6D": "body",
+      "3D": "body",
+      "7A": "headline",
+      "8A": "headline",
+      "2D": "headline",
+      "1A": "body"
+    },
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
+    },
+    "mean": 5.333,
+    "objective": 0.5,
+    "policy_before": {
+      "round": 1,
+      "headline_target": 4,
+      "topic_weight": {
+        "sports": 1.35,
+        "entertainment": 1.35,
+        "current_affairs": 1.35
+      }
+    },
+    "policy_after": {
+      "round": 2,
+      "headline_target": 4,
+      "topic_weight": {
+        "sports": 1.222,
+        "entertainment": 1.492,
+        "current_affairs": 1.492
+      }
+    },
+    "change": "Headline clue quota 4 → 4; topic weights {'sports': 1.35, 'entertainment': 1.35, 'current_affairs': 1.35} → {'sports': 1.222, 'entertainment': 1.492, 'current_affairs': 1.492}. Based only on observed persona scores."
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-26",
+    "article_count": 31,
+    "clue_mix": {
+      "headline": 4,
+      "current_affairs": 1,
+      "sports": 1,
+      "entertainment": 2
+    },
+    "styles": {
+      "5A": "headline",
+      "2D": "body",
+      "1A": "headline",
+      "8A": "headline",
+      "3D": "body",
+      "6A": "body",
+      "7A": "headline",
+      "4D": "body"
+    },
+    "scores": {
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+    },
+    "mean": 5.333,
+    "objective": 0.5,
+    "policy_before": {
+      "round": 2,
+      "headline_target": 4,
+      "topic_weight": {
+        "sports": 1.222,
+        "entertainment": 1.492,
+        "current_affairs": 1.492
+      }
+    },
+    "policy_after": {
+      "round": 3,
+      "headline_target": 4,
+      "topic_weight": {
+        "sports": 1.351,
+        "entertainment": 1.35,
+        "current_affairs": 1.649
+      }
+    },
+    "change": "Headline clue quota 4 → 4; topic weights {'sports': 1.222, 'entertainment': 1.492, 'current_affairs': 1.492} → {'sports': 1.351, 'entertainment': 1.35, 'current_affairs': 1.649}. Based only on observed persona scores."
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-27",
+    "article_count": 36,
+    "clue_mix": {
+      "headline": 4,
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 2
+    },
+    "styles": {
+      "5A": "headline",
+      "3D": "body",
+      "2D": "body",
+      "8A": "headline",
+      "1A": "body",
+      "7A": "headline",
+      "4D": "body",
+      "6D": "headline"
+    },
+    "scores": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 5
+    },
+    "mean": 4.333,
+    "objective": 1.167,
+    "policy_before": {
+      "round": 3,
+      "headline_target": 4,
+      "topic_weight": {
+        "sports": 1.351,
+        "entertainment": 1.35,
+        "current_affairs": 1.649
+      }
+    },
+    "policy_after": {
+      "round": 4,
+      "headline_target": 5,
+      "topic_weight": {
+        "sports": 1.824,
+        "entertainment": 1.822,
+        "current_affairs": 1.822
+      }
+    },
+    "change": "Headline clue quota 4 → 5; topic weights {'sports': 1.351, 'entertainment': 1.35, 'current_affairs': 1.649} → {'sports': 1.824, 'entertainment': 1.822, 'current_affairs': 1.822}. Based only on observed persona scores."
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-28",
+    "article_count": 31,
+    "clue_mix": {
+      "headline": 5,
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "styles": {
+      "6A": "headline",
+      "4D": "headline",
+      "5D": "headline",
+      "7A": "headline",
+      "3D": "body",
+      "2D": "headline",
+      "8A": "body",
+      "1A": "body"
+    },
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "mean": 6.0,
+    "objective": 0.5,
+    "policy_before": {
+      "round": 4,
+      "headline_target": 5,
+      "topic_weight": {
+        "sports": 1.824,
+        "entertainment": 1.822,
+        "current_affairs": 1.822
+      }
+    },
+    "policy_after": {
+      "round": 5,
+      "headline_target": 5,
+      "topic_weight": {
+        "sports": 1.65,
+        "entertainment": 1.649,
+        "current_affairs": 1.649
+      }
+    },
+    "change": "Headline clue quota 5 → 5; topic weights {'sports': 1.824, 'entertainment': 1.822, 'current_affairs': 1.822} → {'sports': 1.65, 'entertainment': 1.649, 'current_affairs': 1.649}. Based only on observed persona scores."
+  }
+]

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "##D######",
+    "#BANK####",
+    "E#R######",
+    "V#T##C#L#",
+    "ELSINORE#",
+    "R####M#A#",
+    "T##ENERGY",
+    "O####D#U#",
+    "NASH#Y#E#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "DARTS",
+      "clue": "News headline: …unable to conjure another world _____ miracle in defeat by Rob…",
+      "topic": "sports",
+      "source": {
+        "title": "Beau Greaves unable to conjure another world darts miracle in defeat by Rob Cross",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/beau-greaves-rob-cross-luke-littler-cor-dekker-world-darts-championship",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "BANK",
+      "clue": "News headline: …doing enough to fill the gap left by shuttered _____ branches",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Are banking hubs doing enough to fill the gap left by shuttered bank branches?",
+        "url": "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "EVERTON",
+      "clue": "News headline: …points at improved _____ Manchester City…",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester City drop Donnarumma then two points at improved Everton Manchester City drop Donnarumma then two points at improved Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "COMEDY",
+      "clue": "From today’s report: …Firstman is the LA _____ performer who now joins…",
+      "topic": "entertainment",
+      "source": {
+        "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
+        "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "LEAGUE",
+      "clue": "News headline: Championship roundup: 10-man Burnley end 437-day wait for home _____ win",
+      "topic": "sports",
+      "source": {
+        "title": "Championship roundup: 10-man Burnley end 437-day wait for home league win",
+        "url": "https://www.theguardian.com/football/2026/dec/29/championship-roundup-10-man-burnley-end-437-day-wait-for-home-league-win",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "ELSINORE",
+      "clue": "News headline: _____’s invented reconciliation between Ian Charleson and Derek Jarman…",
+      "topic": "entertainment",
+      "source": {
+        "title": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of artistic licence",
+        "url": "https://www.theguardian.com/film/2026/dec/29/elsinore-biopics-derek-jarman-hiv",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "ENERGY",
+      "clue": "From today’s report: …Figures from the National _____ System Operator (Neso), which…",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
+        "url": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "NASH",
+      "clue": "From today’s report: …Robin Dixon and Tony _____ paired up to defeat…",
+      "topic": "sports",
+      "source": {
+        "title": "Robin Dixon obituary",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/robin-dixon-obituary-lord-glentoran-obituary",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DARTS"
+        },
+        {
+          "word": "2A",
+          "guess": "BANK"
+        },
+        {
+          "word": "5D",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "6A",
+          "guess": "ELSINORE"
+        },
+        {
+          "word": "8A",
+          "guess": "NASH"
+        },
+        {
+          "word": "3D",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DARTS"
+        },
+        {
+          "word": "2A",
+          "guess": "BANK"
+        },
+        {
+          "word": "5D",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "6A",
+          "guess": "ELSINORE"
+        },
+        {
+          "word": "4D",
+          "guess": "COMEDY"
+        },
+        {
+          "word": "3D",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DARTS"
+        },
+        {
+          "word": "2A",
+          "guess": "BANK"
+        },
+        {
+          "word": "5D",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "6A",
+          "guess": "ELSINORE"
+        },
+        {
+          "word": "7A",
+          "guess": "ENERGY"
+        },
+        {
+          "word": "3D",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

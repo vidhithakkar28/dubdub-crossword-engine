@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-5",
+  "news_date": "2026-12-28",
+  "grid": [
+    "#########",
+    "###EUROPE",
+    "#T#####A#",
+    "#E#L#L#T#",
+    "JAPANESE#",
+    "#M#B#A#R#",
+    "###O#G###",
+    "###U#U###",
+    "STAR#ENDS"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "EUROPE",
+      "clue": "From today’s report: …made closer ties with _____ one of his main…",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Just give him a chance’: Andy Burnham’s constituents on his first months in office",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "PATER",
+      "clue": "News headline: Teenager _____ steers Northampton past Harlequins in Twickenham thriller",
+      "topic": "sports",
+      "source": {
+        "title": "Teenager Pater steers Northampton past Harlequins in Twickenham thriller",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/harlequins-northampton-prem-rugby-union-match-report",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "TEAM",
+      "clue": "From today’s report: …SumerSports, Kyle Shanahan’s _____ had the scoring advantage…",
+      "topic": "sports",
+      "source": {
+        "title": "The Chiefs remain Kyle Shanahan and the 49ers’ dreaded white whale",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/kyle-shanahan-san-francisco-49ers-kansas-city-chiefs",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "LABOUR",
+      "clue": "News headline: …second jobs still fail ‘sniff test’, says top _____ MP",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Parliament’s rules on lobbying and second jobs still fail ‘sniff test’, says top Labour MP",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/parliaments-rules-on-lobbying-and-second-jobs-still-fail-sniff-test-says-top-labour-mp",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "LEAGUE",
+      "clue": "News headline: Why does the Premier _____ season so far feel like a…",
+      "topic": "sports",
+      "source": {
+        "title": "Why does the Premier League season so far feel like a mess?",
+        "url": "https://www.theguardian.com/football/2026/dec/28/why-does-the-premier-league-season-feel-like-a-mess",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "JAPANESE",
+      "clue": "News headline: Popularity of _____ anime and manga surges among British teenagers",
+      "topic": "entertainment",
+      "source": {
+        "title": "Popularity of Japanese anime and manga surges among British teenagers",
+        "url": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "STAR",
+      "clue": "News headline: …last stand? Five-_____ albums you…",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shoegaze rippers, raw gay anthems – and is this Dexys’ last stand? Five-star albums you may have missed this year",
+        "url": "https://www.theguardian.com/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "ENDS",
+      "clue": "From today’s report: …s debut feature It _____, where four gen-Zers…",
+      "topic": "entertainment",
+      "source": {
+        "title": "The best films of 2026 … you might not have seen",
+        "url": "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "4D",
+          "guess": "LABOUR"
+        },
+        {
+          "word": "6A",
+          "guess": "JAPANESE"
+        },
+        {
+          "word": "2D",
+          "guess": "PATER"
+        },
+        {
+          "word": "3D",
+          "guess": "TEAM"
+        },
+        {
+          "word": "7A",
+          "guess": "STAR"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "4D",
+          "guess": "LABOUR"
+        },
+        {
+          "word": "6A",
+          "guess": "JAPANESE"
+        },
+        {
+          "word": "2D",
+          "guess": "PATER"
+        },
+        {
+          "word": "8A",
+          "guess": "ENDS"
+        },
+        {
+          "word": "7A",
+          "guess": "STAR"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "4D",
+          "guess": "LABOUR"
+        },
+        {
+          "word": "6A",
+          "guess": "JAPANESE"
+        },
+        {
+          "word": "1A",
+          "guess": "EUROPE"
+        },
+        {
+          "word": "2D",
+          "guess": "PATER"
+        },
+        {
+          "word": "7A",
+          "guess": "STAR"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

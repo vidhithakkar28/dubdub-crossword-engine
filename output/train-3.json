@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-3",
+  "news_date": "2026-12-26",
+  "grid": [
+    "#########",
+    "###TEST##",
+    "####C###M",
+    "G###O###A",
+    "H#WINE##R",
+    "I###O#EVE",
+    "BAVUMA##S",
+    "L###I###C",
+    "I###CHINA"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "TEST",
+      "clue": "News headline: …Boxing Day _____ Australia stumble…",
+      "topic": "sports",
+      "source": {
+        "title": "Australia stumble before rain halts New Zealand momentum in Boxing Day Test Australia stumble before rain halts New Zealand momentum in Boxing Day Test",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/australia-new-zealand-third-test-boxing-day-one-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "ECONOMIC",
+      "clue": "From today’s report: …whizz-bang amazing, its _____ impact remains slight. It…",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI is everywhere. Why aren’t more businesses embracing it?",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "MARESCA",
+      "clue": "From today’s report: …match conversation. Afterwards, Enzo _____ said his team needed…",
+      "topic": "sports",
+      "source": {
+        "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+        "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "GHIBLI",
+      "clue": "From today’s report: …for one of Studio _____’s most magical offerings…",
+      "topic": "entertainment",
+      "source": {
+        "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+        "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "WINE",
+      "clue": "News headline: The great Italian _____ heist: who stole 30,000 bottles from high-end…",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+        "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 7,
+      "answer": "EVE",
+      "clue": "From today’s report: …a New Year’s _____ classic for a reason…",
+      "topic": "entertainment",
+      "source": {
+        "title": "From Jumanji to The Traitors: your complete entertainment guide to the week ahead",
+        "url": "https://www.theguardian.com/culture/2026/dec/26/jumanji-making-wallace-hokusai-gromit-your-complete-entertainment-guide-to-the-week-ahead",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BAVUMA",
+      "clue": "News headline: …Test despite _____ defiance England…",
+      "topic": "sports",
+      "source": {
+        "title": "England seize upper hand against South Africa in second Test despite Bavuma defiance England seize upper hand against South Africa in second Test despite Bavuma defiance",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/england-seize-upper-hand-against-south-africa-in-second-test-despite-bavuma-defiance",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "CHINA",
+      "clue": "News headline: _____ hopes boosting childcare will address looming demographic crisis",
+      "topic": "current_affairs",
+      "source": {
+        "title": "China hopes boosting childcare will address looming demographic crisis",
+        "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "WINE"
+        },
+        {
+          "word": "3D",
+          "guess": "MARESCA"
+        },
+        {
+          "word": "8A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "1A",
+          "guess": "TEST"
+        },
+        {
+          "word": "7A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "WINE"
+        },
+        {
+          "word": "4D",
+          "guess": "GHIBLI"
+        },
+        {
+          "word": "6A",
+          "guess": "EVE"
+        },
+        {
+          "word": "8A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "1A",
+          "guess": "TEST"
+        },
+        {
+          "word": "7A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "WINE"
+        },
+        {
+          "word": "2D",
+          "guess": "ECONOMIC"
+        },
+        {
+          "word": "8A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "1A",
+          "guess": "TEST"
+        },
+        {
+          "word": "7A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

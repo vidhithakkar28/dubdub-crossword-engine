@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "#########",
+    "#WEST####",
+    "###C#S###",
+    "S##H#E###",
+    "T#TOUR#D#",
+    "A##O#IRAN",
+    "REAL#E#R#",
+    "###S#S#T#",
+    "#######S#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "WEST",
+      "clue": "From today’s report: …in Golders Green, north-_____ London. He attended the…",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mitch Murray obituary",
+        "url": "https://www.theguardian.com/music/2026/dec/31/mitch-murray-obituary",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "SCHOOLS",
+      "clue": "From today’s report: …condemned by those same _____, parents and children executives…",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+        "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "SERIES",
+      "clue": "From today’s report: …challenges: in the World _____, 27 of the 29 appeals were…",
+      "topic": "sports",
+      "source": {
+        "title": "The best, worst and weirdest of American sports in 2026",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "STAR",
+      "clue": "News headline: …soft sapphic soul’ _____ breaking out of…",
+      "topic": "entertainment",
+      "source": {
+        "title": "The musicians you need to know in 2027: D’Leesa, the ‘soft sapphic soul’ star breaking out of her bedroom",
+        "url": "https://www.theguardian.com/culture/2026/dec/31/the-musicians-you-need-to-know-in-2027-dleesa",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "TOUR",
+      "clue": "News headline: …in the plans’ to _____ India as Australia coach…",
+      "topic": "sports",
+      "source": {
+        "title": "Nathan Lyon ‘in the plans’ to tour India as Australia coach pleads for Smith to play on",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/australia-test-squad-india-tour-nathan-lyon-smith-mcdonald",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "DARTS",
+      "clue": "News headline: …feel any different’: Beau Greaves on becoming a female _____ trailblazer",
+      "topic": "sports",
+      "source": {
+        "title": "‘I don’t feel any different’: Beau Greaves on becoming a female darts trailblazer",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/beau-greaves-on-becoming-female-darts-trailblazer",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "IRAN",
+      "clue": "News headline: …after Trump said to be weighing up fresh strikes on _____",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+        "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "REAL",
+      "clue": "News headline: JJ Gabriel seals _____ Madrid move as Manchester United get fee…",
+      "topic": "sports",
+      "source": {
+        "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
+        "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "DARTS"
+        },
+        {
+          "word": "7A",
+          "guess": "IRAN"
+        },
+        {
+          "word": "8A",
+          "guess": "REAL"
+        },
+        {
+          "word": "3D",
+          "guess": "SERIES"
+        },
+        {
+          "word": "5A",
+          "guess": "TOUR"
+        },
+        {
+          "word": "4D",
+          "guess": "STAR"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "DARTS"
+        },
+        {
+          "word": "7A",
+          "guess": "IRAN"
+        },
+        {
+          "word": "8A",
+          "guess": "REAL"
+        },
+        {
+          "word": "1A",
+          "guess": "WEST"
+        },
+        {
+          "word": "5A",
+          "guess": "TOUR"
+        },
+        {
+          "word": "4D",
+          "guess": "STAR"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "DARTS"
+        },
+        {
+          "word": "7A",
+          "guess": "IRAN"
+        },
+        {
+          "word": "8A",
+          "guess": "REAL"
+        },
+        {
+          "word": "2D",
+          "guess": "SCHOOLS"
+        },
+        {
+          "word": "5A",
+          "guess": "TOUR"
+        },
+        {
+          "word": "4D",
+          "guess": "STAR"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
